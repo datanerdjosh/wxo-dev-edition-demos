@@ -1,0 +1,57 @@
+{
+  "name": "New Contract Review",
+  "description": "Standard review of a new vendor contract against bank procurement policies.",
+  "inputs": {
+    "contract_text": {
+      "type": "string",
+      "description": "Full text of the contract to review."
+    }
+  },
+  "steps": [
+    {
+      "id": "extract_metadata",
+      "type": "tool",
+      "toolkit": "contract-mcp-tools",
+      "tool": "extract_contract_metadata",
+      "input_mapping": {
+        "text": "inputs.contract_text"
+      },
+      "output_mapping": {
+        "metadata": "steps.extract_metadata.result"
+      }
+    },
+    {
+      "id": "check_policies",
+      "type": "tool",
+      "toolkit": "contract-mcp-tools",
+      "tool": "check_policy_compliance",
+      "input_mapping": {
+        "contract.contract_id": "\"new_contract\"",
+        "contract.text": "inputs.contract_text"
+      },
+      "output_mapping": {
+        "issues": "steps.check_policies.result"
+      }
+    },
+    {
+      "id": "generate_summary",
+      "type": "tool",
+      "toolkit": "contract-mcp-tools",
+      "tool": "generate_risk_summary",
+      "input_mapping": {
+        "contract.contract_id": "\"new_contract\"",
+        "contract.text": "inputs.contract_text",
+        "metadata": "steps.extract_metadata.result",
+        "issues": "steps.check_policies.result"
+      },
+      "output_mapping": {
+        "risk_summary": "steps.generate_summary.result"
+      }
+    }
+  ],
+  "outputs": {
+    "metadata": "steps.extract_metadata.result",
+    "issues": "steps.check_policies.result",
+    "risk_summary": "steps.generate_summary.result"
+  }
+}

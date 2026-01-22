@@ -1,0 +1,22 @@
+{
+  "spec_version": "7.0",
+  "kind": "mcp",
+  "name": "contract-mcp-tools-v7",
+  "description": "MCP tools for contract parsing, comparison, and policy compliance checks for a regional bank procurement team.",
+  "command": "[\"/usr/bin/env\", \"python3\", \"main.py\"]",
+  "package_root": "agents/contract-mcp",
+  "tools": [
+  "extract_contract_metadata",
+  "compare_contracts",
+  "check_policy_compliance",
+  "analyze_contract_for_risk",
+  "suggest_redlines_for_issues"
+],
+  "env": {
+  "CONTRACT_LLM_API_KEY": "your-openai-api-key-here",
+  "CONTRACT_LLM_MODEL": "gpt-4.1-mini",
+  "CONTRACT_LLM_API_BASE": "https://api.openai.com/v1"
+}
+
+}
+

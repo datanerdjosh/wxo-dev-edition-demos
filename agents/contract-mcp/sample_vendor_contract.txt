@@ -1,0 +1,31 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+
+This Software Subscription Agreement ("Agreement") is entered into as of Dec 25, 2025
+by and between ACME CLOUD SOLUTIONS LTD. ("Provider") and REGIONAL BANK, N.A. ("Customer").
+
+1. Term and Renewal.
+The initial subscription term shall be sixty (60) months from the Effective Date and
+shall automatically renew for successive periods of twelve (12) months unless either
+party provides written notice of non-renewal at least ninety (90) days prior to the
+end of the then-current term.
+
+2. Fees and Payment.
+Customer shall pay the subscription fees set forth in Exhibit A.
+Provider may increase fees by up to ten percent (10%) annually upon renewal.
+
+3. Limitation of Liability.
+Provider's aggregate liability under this Agreement shall not exceed an amount equal to
+twenty-four (24) months of subscription fees paid by Customer under this Agreement.
+
+4. Data Hosting and Security.
+Customer data may be hosted in any data center used by Provider or its subcontractors,
+including facilities located in Asia-Pacific, Europe, or other regions, subject to
+Provider's internal security controls and certifications.
+
+5. Termination.
+Either party may terminate this Agreement for convenience upon one hundred eighty (180)
+days' prior written notice. Termination for cause is not specifically addressed.
+
+6. Governing Law.
+This Agreement and any disputes arising out of or relating to it shall be governed by
+the laws of the State of Delaware.

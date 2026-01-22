@@ -1,0 +1,23 @@
+{
+  "spec_version": "7.0",
+  "kind": "mcp",
+  "name": "etl-docs-mcp-tools",
+  "description": "MCP tools for querying ETL job documentation from GitLab. Supports JOB_FraudDetectionScoring, JOB_InterestCalculation, and JOB_TransactionProcessing.",
+  "command": "[\"/usr/bin/env\", \"python3\", \"main.py\"]",
+  "package_root": "agents/etl-docs-mcp",
+  "tools": [
+    "list_etl_jobs",
+    "get_job_summary",
+    "get_job_documentation",
+    "get_all_job_files",
+    "get_job_business_rules",
+    "get_job_calculations",
+    "search_job_documentation",
+    "compare_etl_jobs"
+  ],
+  "env": {
+    "GITLAB_URL": "http://192.168.1.167:9080",
+    "GITLAB_PROJECT": "banking-etl1/documentation",
+    "GITLAB_TOKEN": ""
+  }
+}

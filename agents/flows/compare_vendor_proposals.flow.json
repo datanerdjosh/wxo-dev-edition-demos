@@ -1,0 +1,34 @@
+{
+  "name": "Compare Vendor Proposals",
+  "description": "Compare two vendor contracts and produce a clause-level comparison.",
+  "inputs": {
+    "base_contract_text": {
+      "type": "string",
+      "description": "Text of the base contract (e.g., standard MSA or incumbent vendor)."
+    },
+    "candidate_contract_text": {
+      "type": "string",
+      "description": "Text of the candidate vendor contract."
+    }
+  },
+  "steps": [
+    {
+      "id": "compare",
+      "type": "tool",
+      "toolkit": "contract-mcp-tools",
+      "tool": "compare_contracts",
+      "input_mapping": {
+        "base.contract_id": "\"base\"",
+        "base.text": "inputs.base_contract_text",
+        "candidate.contract_id": "\"candidate\"",
+        "candidate.text": "inputs.candidate_contract_text"
+      },
+      "output_mapping": {
+        "comparison": "steps.compare.result"
+      }
+    }
+  ],
+  "outputs": {
+    "comparison": "steps.compare.result"
+  }
+}

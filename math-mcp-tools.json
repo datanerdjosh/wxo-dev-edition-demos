@@ -1,0 +1,10 @@
+{
+  "spec_version": "1.0",
+  "kind": "mcp",
+  "name": "math-mcp-tools",
+  "description": "MCP tools for mathematical operations including calculating factorial",
+  "command": "[\"python3\", \"main.py\"]",
+  "package_root": "agents/mcp-tools",
+  "tools": "*",
+  "env": {}
+}

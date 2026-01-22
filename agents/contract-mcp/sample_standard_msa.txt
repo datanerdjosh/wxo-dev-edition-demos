@@ -1,0 +1,36 @@
+MASTER SERVICES AGREEMENT
+
+This Agreement is made and entered into as of January 1, 2025 (the "Effective Date")
+by and between REGIONAL BANK, N.A. ("Customer") and ACME TECHNOLOGY, INC. ("Vendor").
+
+1. Term.
+The initial term of this Agreement shall be thirty-six (36) months from the Effective Date.
+This Agreement shall not automatically renew, and any extension shall be subject to
+mutual written agreement by the parties.
+
+2. Fees and Payment.
+Customer shall pay the fees set forth in the applicable Statements of Work.
+Except as expressly provided herein, all fees are non-refundable.
+
+3. Limitation of Liability.
+Vendor's aggregate liability under this Agreement shall not exceed an amount equal to
+twelve (12) months of fees paid by Customer under the applicable Statement of Work.
+
+4. Data Security and Residency.
+Vendor shall host and process Customer Data only in data centers located within
+the United States or European Union. Vendor shall maintain administrative, physical,
+and technical safeguards consistent with industry standards and applicable regulatory
+requirements for financial institutions.
+
+5. Audit Rights.
+Customer shall have the right, upon reasonable notice and during normal business hours,
+to audit Vendor's relevant books and records no more than once per calendar year.
+
+6. Termination for Cause.
+Customer may terminate this Agreement immediately upon written notice in the event of
+Vendor's material breach, including any failure to maintain required regulatory
+compliance, subject to a thirty (30) day cure period where feasible.
+
+7. Governing Law.
+This Agreement shall be governed by the laws of the State of New York, without regard
+to conflict of laws principles.

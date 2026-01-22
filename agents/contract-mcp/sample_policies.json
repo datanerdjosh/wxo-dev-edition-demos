@@ -1,0 +1,52 @@
+[
+  {
+    "id": "TERM_MAX_36",
+    "description": "Vendor contracts should not exceed an initial term of 36 months without exception approval.",
+    "max_term_months": 36,
+    "require_data_residency_us_eu": false,
+    "max_liability_cap_months": null,
+    "require_audit_rights": false,
+    "require_termination_for_cause": false,
+    "severity": "Medium"
+  },
+  {
+    "id": "DATA_RESIDENCY_US_EU",
+    "description": "Customer data should be hosted and stored only in the US or EU unless an exception is granted.",
+    "max_term_months": null,
+    "require_data_residency_us_eu": true,
+    "max_liability_cap_months": null,
+    "require_audit_rights": false,
+    "require_termination_for_cause": false,
+    "severity": "High"
+  },
+  {
+    "id": "LIABILITY_CAP_12M",
+    "description": "Total liability should not exceed 12 months of recurring fees without exception approval.",
+    "max_term_months": null,
+    "require_data_residency_us_eu": false,
+    "max_liability_cap_months": 12,
+    "require_audit_rights": false,
+    "require_termination_for_cause": false,
+    "severity": "High"
+  },
+  {
+    "id": "AUDIT_RIGHTS_REQUIRED",
+    "description": "Critical vendors must provide reasonable audit rights to the bank.",
+    "max_term_months": null,
+    "require_data_residency_us_eu": false,
+    "max_liability_cap_months": null,
+    "require_audit_rights": true,
+    "require_termination_for_cause": false,
+    "severity": "Medium"
+  },
+  {
+    "id": "TERMINATION_FOR_CAUSE_REQUIRED",
+    "description": "Contracts must include termination-for-cause rights for material breach and regulatory requirements.",
+    "max_term_months": null,
+    "require_data_residency_us_eu": false,
+    "max_liability_cap_months": null,
+    "require_audit_rights": false,
+    "require_termination_for_cause": true,
+    "severity": "High"
+  }
+]
